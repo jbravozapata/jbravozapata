@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hola, soy Alexander 👋
 
-<!--
-**jbravozapata/jbravozapata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desarrollador de aplicaciones y sistemas administrativos.
 
-Here are some ideas to get you started:
+Actualmente trabajo en desarrollo móvil y backend, enfocado en aplicaciones Flutter, APIs REST, sistemas empresariales y plataformas SaaS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tecnologías
+
+- Flutter
+- Dart
+- Python
+- Django
+- PostgreSQL
+- C#
+- WPF
+- SQLite
+- Firebase
+- REST APIs
+
+---
+
+## 📱 Experiencia
+
+### Gescolar
+Participación en desarrollo y mantenimiento de aplicaciones móviles educativas conectadas a APIs REST, dashboards dinámicos y sistemas administrativos.
+
+### Proyectos independientes
+Desarrollo de plataformas SaaS, sistemas administrativos y herramientas empresariales personalizadas.
+
+---
+
+## 🛠️ Proyectos Destacados
+
+### 🏢 Sistema Inventario GAD
+Sistema administrativo desarrollado en C# y WPF para control de bienes, inventario institucional y reportes PDF.
+
+### 🚛 Plataforma Logística SaaS
+Sistema multiempresa desarrollado para gestión logística y administrativa con branding dinámico y arquitectura escalable.
