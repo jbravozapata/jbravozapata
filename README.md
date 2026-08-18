@@ -1,40 +1,42 @@
 # Hola, soy Alexander 👋
 
-💻 Desarrollador de aplicaciones y sistemas administrativos.
+Soy desarrollador de software especializado en **aplicaciones móviles, backend y sistemas administrativos**. Construyo soluciones con Flutter, Django, APIs REST y tecnologías de escritorio, con énfasis en productos claros, mantenibles y útiles para el negocio.
 
-Actualmente trabajo en desarrollo móvil y backend, enfocado en aplicaciones Flutter, APIs REST, sistemas empresariales y plataformas SaaS.
+## 👨‍💻 Sobre mí
 
----
+- Desarrollo aplicaciones móviles educativas y empresariales con **Flutter y Dart**.
+- Diseño backends y **APIs REST** con Python, Django y PostgreSQL.
+- Construyo sistemas administrativos, plataformas SaaS y aplicaciones de escritorio.
+- Tengo experiencia integrando dashboards, autenticación, reportes y flujos multiempresa.
 
-## 🚀 Tecnologías
+## 🧰 Stack tecnológico
 
-- Flutter
-- Dart
-- Python
-- Django
-- PostgreSQL
-- C#
-- WPF
-- SQLite
-- Firebase
-- REST APIs
+| Área | Tecnologías |
+| --- | --- |
+| Móvil | Flutter, Dart, Firebase |
+| Backend | Python, Django, REST APIs |
+| Datos | PostgreSQL, SQLite |
+| Escritorio | C#, WPF, XAML, Entity Framework Core |
+| Herramientas | Git, GitHub, QuestPDF |
 
----
-
-## 📱 Experiencia
+## 🚀 Experiencia
 
 ### Gescolar
-Participación en desarrollo y mantenimiento de aplicaciones móviles educativas conectadas a APIs REST, dashboards dinámicos y sistemas administrativos.
+
+Desarrollo y mantenimiento de aplicaciones móviles educativas conectadas a APIs REST, dashboards dinámicos y sistemas administrativos.
 
 ### Proyectos independientes
-Desarrollo de plataformas SaaS, sistemas administrativos y herramientas empresariales personalizadas.
 
----
+Desarrollo de plataformas SaaS, sistemas administrativos y herramientas empresariales personalizadas, con arquitectura escalable y branding dinámico.
 
-## 🛠️ Proyectos Destacados
+## 📌 Proyecto destacado
 
-### 🏢 Sistema Inventario GAD
-Sistema administrativo desarrollado en C# y WPF para control de bienes, inventario institucional y reportes PDF.
+### [Sistema Inventario GAD](https://github.com/jbravozapata/inventario-gad)
 
-### 🚛 Plataforma Logística SaaS
-Sistema multiempresa desarrollado para gestión logística y administrativa con branding dinámico y arquitectura escalable.
+Aplicación de escritorio en C# y WPF para administrar bienes institucionales, inventario, movimientos, ubicaciones, usuarios y reportes PDF.
+
+**Tecnologías:** C#, WPF, XAML, Entity Framework Core, SQLite y QuestPDF.
+
+## 🎯 Enfoque profesional
+
+Me interesa crear software que simplifique procesos reales, conecte equipos y convierta operaciones administrativas complejas en experiencias más claras y eficientes.
