@@ -4,7 +4,7 @@ Soy desarrollador de software especializado en **aplicaciones móviles, backend 
 
 ## 👨‍💻 Sobre mí
 
-- Desarrollo aplicaciones móviles educativas y empresariales con **Flutter y Dart**.
+- Desarrollo aplicaciones móviles educativas, administrativas y empresariales con **Flutter y Dart**.
 - Diseño backends y **APIs REST** con Python, Django y PostgreSQL.
 - Construyo sistemas administrativos, plataformas SaaS y aplicaciones de escritorio.
 - Tengo experiencia integrando dashboards, autenticación, reportes y flujos multiempresa.
