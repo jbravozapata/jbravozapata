@@ -29,6 +29,16 @@ Desarrollo y mantenimiento de aplicaciones móviles educativas conectadas a APIs
 
 Desarrollo de plataformas SaaS, sistemas administrativos y herramientas empresariales personalizadas, con arquitectura escalable y branding dinámico.
 
+## 🤝 Proyectos en colaboración
+
+### Auria
+
+Participación en el desarrollo de una plataforma web empresarial, trabajando en arquitectura, interfaz e integración de servicios.
+
+### Ronmed
+
+Participación en el desarrollo de una plataforma logística SaaS multiempresa, orientada a procesos operativos y administrativos.
+
 ## 📌 Proyecto destacado
 
 ### [Sistema Inventario GAD](https://github.com/jbravozapata/inventario-gad)
